@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="568" viewBox="0 0 1280 568" role="img" aria-labelledby="title desc">
+  <title id="title">Terminal session with Adhika Dwiki Septian</title>
+  <desc id="desc">adhika@dev :: full-stack engineer, AI and agent tooling. whoami: Adhika Dwiki Septian, full-stack engineer. cat mission.txt: Web systems that hold up under real workflows. AI agents that do more than demo well. ls ~/featured: nurulhusna-web, angkringan_pos, sistem-rekomendasi-wisata-yogyakarta. focus: web systems and AI agents. stack: TypeScript, Svelte, Next.js, PHP, Python. status: open for freelance work. contact: adhikaseptian5@gmail.com.</desc>
+  <defs>
+    <style>
+      .mono {
+        font-family: 'JetBrains Mono', 'Cascadia Mono', 'Cascadia Code', 'SFMono-Regular', 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+      }
+      .ch { opacity: 0; animation: chIn 0.01s linear forwards; }
+      .fade { opacity: 0; animation: fadeIn 0.16s ease-out forwards; }
+      .out { opacity: 0; animation: outIn 0.28s ease-out forwards; }
+      .cursor { opacity: 1; animation: cursorOn 0.01s linear 6.5s both, blink 1.05s steps(1, end) 6.5s infinite; }
+      @keyframes chIn { to { opacity: 1; } }
+      @keyframes fadeIn { to { opacity: 1; } }
+      @keyframes outIn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes cursorOn { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes blink { 0%, 50% { opacity: 1; } 50.01%, 100% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .ch, .fade, .out, .cursor { animation: none !important; opacity: 1 !important; }
+      }
+    </style>
+    <radialGradient id="glow" cx="0.12" cy="0.05" r="0.9">
+      <stop offset="0" stop-color="#3FB950" stop-opacity="0.10"/>
+      <stop offset="0.45" stop-color="#39C5CF" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#0D1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ascii" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39C5CF"/>
+      <stop offset="1" stop-color="#3FB950"/>
+    </linearGradient>
+  </defs>
+
+  <!-- window -->
+  <rect x="0.5" y="0.5" width="1279" height="567" rx="16" fill="#0D1117"/>
+  <rect x="1" y="1" width="1278" height="566" rx="15.5" fill="url(#glow)"/>
+  <path d="M16 1 H1264 A15 15 0 0 1 1279 16 V45 H1 V16 A15 15 0 0 1 16 1 Z" fill="#161B22"/>
+  <line x1="1" y1="45" x2="1279" y2="45" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="1279" height="567" rx="16" fill="none" stroke="#30363D"/>
+
+  <!-- title bar -->
+  <circle cx="28" cy="23" r="6" fill="#FF5F56"/>
+  <circle cx="50" cy="23" r="6" fill="#FFBD2E"/>
+  <circle cx="72" cy="23" r="6" fill="#27C93F"/>
+  <text x="640" y="28" text-anchor="middle" class="mono" font-size="14" fill="#8B949E">adhika@dev: ~/profile — zsh</text>
+
+  <!-- ASCII monogram -->
+  <text class="mono" font-size="23" fill="url(#ascii)" xml:space="preserve" aria-hidden="true"><tspan x="56" y="106"> █████  ██████ </tspan><tspan x="56" y="129">██   ██ ██   ██</tspan><tspan x="56" y="152">██   ██ ██   ██</tspan><tspan x="56" y="175">███████ ██   ██</tspan><tspan x="56" y="198">██   ██ ██   ██</tspan><tspan x="56" y="221">██   ██ ██████ </tspan></text>
+
+  <!-- neofetch-style info -->
+  <text x="332" y="104" class="mono" font-size="22"><tspan fill="#39C5CF" font-weight="700">adhika@dev</tspan><tspan fill="#8B949E"> :: </tspan><tspan fill="#E6EDF3" font-weight="600">full-stack engineer · AI &amp; agent tooling</tspan></text>
+
+  <text x="332" y="154" class="mono" font-size="18"><tspan fill="#8B949E">focus</tspan><tspan x="436" fill="#C9D1D9">web systems · AI agents</tspan></text>
+  <text x="332" y="182" class="mono" font-size="18"><tspan fill="#8B949E">stack</tspan><tspan x="436" fill="#C9D1D9">TypeScript · Svelte · Next.js · PHP · Python</tspan></text>
+  <text x="332" y="210" class="mono" font-size="18"><tspan fill="#8B949E">status</tspan><tspan x="436" fill="#3FB950">●</tspan><tspan fill="#E6EDF3" font-weight="600"> open for freelance work</tspan></text>
+  <text x="332" y="238" class="mono" font-size="18"><tspan fill="#8B949E">contact</tspan><tspan x="436" fill="#39C5CF">adhikaseptian5@gmail.com</tspan></text>
+
+  <line x1="56" y1="266" x2="1224" y2="266" stroke="#30363D" stroke-dasharray="2 6" stroke-linecap="round"/>
+
+  <!-- command sequence -->
+  <g class="mono" font-size="19">
+    <!-- whoami -->
+    <text x="56" y="306" class="fade" style="animation-delay:0.15s"><tspan fill="#3FB950" font-weight="700">adhika@dev</tspan><tspan fill="#8B949E"> ~ </tspan><tspan fill="#39C5CF">$</tspan><tspan fill="#E6EDF3"> </tspan><tspan class="ch" style="animation-delay:0.55s">w</tspan><tspan class="ch" style="animation-delay:0.625s">h</tspan><tspan class="ch" style="animation-delay:0.70s">o</tspan><tspan class="ch" style="animation-delay:0.775s">a</tspan><tspan class="ch" style="animation-delay:0.85s">m</tspan><tspan class="ch" style="animation-delay:0.925s">i</tspan></text>
+    <text x="56" y="336" class="out" style="animation-delay:1.40s"><tspan fill="#E6EDF3" font-weight="700">Adhika Dwiki Septian</tspan><tspan fill="#8B949E"> — </tspan><tspan fill="#39C5CF">full-stack engineer</tspan></text>
+
+    <!-- mission -->
+    <text x="56" y="374" class="fade" style="animation-delay:2.05s"><tspan fill="#3FB950" font-weight="700">adhika@dev</tspan><tspan fill="#8B949E"> ~ </tspan><tspan fill="#39C5CF">$</tspan><tspan fill="#E6EDF3"> </tspan><tspan class="ch" style="animation-delay:2.20s">c</tspan><tspan class="ch" style="animation-delay:2.255s">a</tspan><tspan class="ch" style="animation-delay:2.31s">t</tspan><tspan class="ch" style="animation-delay:2.365s">&#160;</tspan><tspan class="ch" style="animation-delay:2.42s">m</tspan><tspan class="ch" style="animation-delay:2.475s">i</tspan><tspan class="ch" style="animation-delay:2.53s">s</tspan><tspan class="ch" style="animation-delay:2.585s">s</tspan><tspan class="ch" style="animation-delay:2.64s">i</tspan><tspan class="ch" style="animation-delay:2.695s">o</tspan><tspan class="ch" style="animation-delay:2.75s">n</tspan><tspan class="ch" style="animation-delay:2.805s">.</tspan><tspan class="ch" style="animation-delay:2.86s">t</tspan><tspan class="ch" style="animation-delay:2.915s">x</tspan><tspan class="ch" style="animation-delay:2.97s">t</tspan></text>
+    <text x="56" y="404" class="out" style="animation-delay:3.35s"><tspan fill="#3FB950">→ </tspan><tspan fill="#E6EDF3">Web systems</tspan><tspan fill="#C9D1D9"> that hold up under real workflows.</tspan></text>
+    <text x="56" y="432" class="out" style="animation-delay:3.60s"><tspan fill="#3FB950">→ </tspan><tspan fill="#E6EDF3">AI agents</tspan><tspan fill="#C9D1D9"> that do more than demo well.</tspan></text>
+
+    <!-- featured -->
+    <text x="56" y="470" class="fade" style="animation-delay:4.30s"><tspan fill="#3FB950" font-weight="700">adhika@dev</tspan><tspan fill="#8B949E"> ~ </tspan><tspan fill="#39C5CF">$</tspan><tspan fill="#E6EDF3"> </tspan><tspan class="ch" style="animation-delay:4.45s">l</tspan><tspan class="ch" style="animation-delay:4.51s">s</tspan><tspan class="ch" style="animation-delay:4.57s">&#160;</tspan><tspan class="ch" style="animation-delay:4.63s">~</tspan><tspan class="ch" style="animation-delay:4.69s">/</tspan><tspan class="ch" style="animation-delay:4.75s">f</tspan><tspan class="ch" style="animation-delay:4.81s">e</tspan><tspan class="ch" style="animation-delay:4.87s">a</tspan><tspan class="ch" style="animation-delay:4.93s">t</tspan><tspan class="ch" style="animation-delay:4.99s">u</tspan><tspan class="ch" style="animation-delay:5.05s">r</tspan><tspan class="ch" style="animation-delay:5.11s">e</tspan><tspan class="ch" style="animation-delay:5.17s">d</tspan></text>
+    <text x="56" y="500" class="out" style="animation-delay:5.55s"><tspan fill="#39C5CF">nurulhusna-web/</tspan><tspan fill="#C9D1D9">  </tspan><tspan fill="#39C5CF">angkringan_pos/</tspan><tspan fill="#C9D1D9">  </tspan><tspan fill="#39C5CF">sistem-rekomendasi-wisata-yogyakarta/</tspan></text>
+
+    <!-- idle prompt -->
+    <text x="56" y="538" class="fade" style="animation-delay:6.30s"><tspan fill="#3FB950" font-weight="700">adhika@dev</tspan><tspan fill="#8B949E"> ~ </tspan><tspan fill="#39C5CF">$</tspan><tspan fill="#E6EDF3"> </tspan><tspan class="cursor" fill="#E6EDF3">█</tspan></text>
+  </g>
+</svg>
