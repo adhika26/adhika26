@@ -46,7 +46,7 @@ A destination recommender for Yogyakarta. Indonesian descriptions pass through c
 
 An installable agent skill for Claude, Claude Code, OpenCode, and Codex. Given a theme, the agent plans a connected short series, writes a Gemini production brief per episode, then turns approved scripts and creator voice recordings into 9:16 720×1280 shorts with synced dialogue, named captions, and frame checks. The studio runs locally on Three.js scene assembly, an esbuild pipeline, Playwright capture, and FFmpeg encoding.
 
-[Source ↗](https://github.com/adhika26/skill-vidio-animation-roblox)
+[Skill animasi Roblox buat video — source ↗](https://github.com/adhika26/skill-vidio-animation-roblox)
 
 ## `$ cat stack.txt`
 
